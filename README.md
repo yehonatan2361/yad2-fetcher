@@ -3,20 +3,20 @@
 ## Landing page (`/index.html`)
 
 A bilingual (Hebrew / English) personal landing page for Yehonatan — portfolio,
-about section, testimonials and a contact form. Plain HTML/CSS/JS, no build
-step required.
+about section, testimonials and a contact form. Everything (markup, CSS and
+JS) lives in a single `index.html` file — no build step, no other files
+needed to run it.
 
 ### Structure
-- `index.html` — page markup, with `data-he` / `data-en` attributes on every
-  translatable element (the language toggle just swaps `textContent` and the
-  page `dir`).
-- `css/style.css` — styling.
-- `js/script.js` — language toggle, mobile nav, scroll-reveal animation, and
-  the contact-form submit handler.
+- `index.html` — the entire site. Uses `data-he` / `data-en` attributes on
+  every translatable element (the language toggle just swaps `textContent`
+  and the page `dir`); styling is in an inline `<style>` block, behavior
+  (language toggle, mobile nav, scroll-reveal animation, contact-form submit
+  handler) is in an inline `<script>` block at the bottom.
 - `img/testimonials/` — drop real WhatsApp testimonial screenshots here.
 
 ### Deploying
-Static site — drag-and-drop the repo (or just these files) onto Netlify or
+Static site, single file — drag-and-drop `index.html` onto Netlify or
 Vercel, or serve via GitHub Pages. No environment variables or build command
 needed.
 
